@@ -2,15 +2,9 @@
 
 This page describes the components of the modeling framework that was developed for the realization of an ecological digital twin of Lake Iseo
 
-## Contenuti
+## Model components
 - [Overview](Overview)
-- [Workflow](Workflow)
-- [Pre-Processor](Pre-Processor)
-- [Bathymetry](Bathymetry)
-- [Boundary Conditions](Boundary-Conditions)
-- [Running AEM3D](Running-AEM3D)
-- [Simulation Modules](Simulation-Modules)
-- [Initialization](Initialization)
-- [Input Files](Input-Files)
-- [Output](Output)
-- [Water Quality Model](Water-Quality-Model)
+- [Watershed Model](Watershed-Model)
+- [Hydrodynamic Model](Hydrodynamic-Model)
+- [Transport Model](Transport-Model)
+- [Water-Quality Model](Water-Quality-Model)
