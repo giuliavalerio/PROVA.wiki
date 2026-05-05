@@ -15,7 +15,7 @@ It accounts for environmental forcing such as:
 
 ## Standard simulation workflow
 
-1. Prepare `bathymetry.dat`
+1. [Prepare bathymetry](Prepare-bathymetry)
 2. Prepare `bc.dat`
 3. Optionally prepare `levee.dat`
 4. Optionally prepare `update.dat`
