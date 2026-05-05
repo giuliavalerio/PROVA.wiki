@@ -13,28 +13,47 @@ It accounts for environmental forcing such as:
 
 ---
 
-## Energy balance
+## Surface Fluxes in AEM3D
 
-# Surface Fluxes (AEM3D)
-
-## Momentum fluxes
+# Momentum fluxes
 | Variable | Formula |
 |----------|--------|
 | τsx (x-component) | C10 ρ0 Wβ Wx |
 | τsy (y-component) | C10 ρ0 Wβ Wy |
 
-## Heat fluxes
+# Heat fluxes
 | Variable | Formula |
 |----------|--------|
 | Latent heat flux | L · 0.622 / Patm · CW · u(wind) · ρ(air) · esat · (Rh − 1) |
 | Sensible heat flux | CH · cp(air) · ρ(air) · (Tair10 − Twater) |
-
-## Radiation
-| Variable | Formula |
-|----------|--------|
 | Shortwave radiation | Qs · (1 − Rsw) |
 | Incoming longwave | ϵair · σ · Tair⁴ · (1 − Rlw) |
 | Emitted longwave | ϵwater · σ · Twater⁴ |
+
+# Parameters
+
+| Parameter | Description |
+|----------|------------|
+| C10 | Bulk wind stress coefficient (wind at 10 m) |
+| CW | Bulk transfer coefficient for latent heat |
+| CH | Bulk transfer coefficient for sensible heat |
+| ρ0 | Reference water density |
+| ρ(air) | Air density |
+| Patm | Atmospheric pressure |
+| Wβ | Wind speed vector |
+| u(wind) | Wind speed magnitude |
+| L | Latent heat of evaporation |
+| cp(air) | Specific heat of air |
+| esat | Saturation vapor pressure |
+| Rh | Relative humidity |
+| Tair10 | Air temperature at 10 m |
+| Twater | Water surface temperature |
+| Qs | Incoming shortwave radiation |
+| C | Cloud cover fraction |
+| Rsw | Shortwave reflectivity |
+| Rlw | Longwave reflectivity |
+| ϵair | Air emissivity |
+| ϵwater | Water emissivity |
 
 ---
 
