@@ -23,7 +23,7 @@ It accounts for environmental forcing such as:
 1. [Prepare the bathymetry file](Prepare-bathymetry)
 2. [Define the boundary conditions](Define-BC)
 3. Run the pre-processor, which generates `sparsedata.unf` and `usedata.unf`
-4. Configure `run_aem3d.dat`
+4. [Set up the simulation] by configuring `run_aem3d.dat`
 5. [Prepare the boundary condition files](Define-BC-files)
 6. [Prepare the initial condition files](Define-INI-files)
 7. [Define the outputs](Define-OUT-files)
