@@ -1,6 +1,6 @@
 # AEM3D model
 
-AEM3D (Aquatic Ecosystem Model 3D) is a numerical modeling tool used to simulate hydrodynamic and thermodynamic processes in aquatic systems.
+AEM3D (Aquatic Ecosystem Model 3D) is a numerical modeling tool used to simulate hydrodynamic and thermodynamic processes in aquatic systems. Full documentation is made available at https://www.hydronumerics.com.au/software/aquatic-ecosystem-model-3d 
 AEM3D can simulate:
 - Water velocity and flow
 - Temperature and stratification
@@ -23,7 +23,7 @@ It accounts for environmental forcing such as:
 1. [Prepare the bathymetry file](Prepare-bathymetry)
 2. [Define the boundary conditions](Define-BC)
 3. Run the pre-processor, which generates `sparsedata.unf` and `usedata.unf`
-4. [Set up the simulation](ste-up) by configuring `run_aem3d.dat`
+4. [Set up the simulation](set-up) by configuring `run_aem3d.dat`
 5. [Prepare the boundary condition files](Define-BC-files)
 6. [Prepare the initial condition files](Define-INI-files)
 7. [Define the outputs](Define-OUT-files)
