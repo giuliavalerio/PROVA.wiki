@@ -15,13 +15,13 @@ It accounts for environmental forcing such as:
 
 ## Surface Fluxes in AEM3D
 
-# Momentum fluxes
+### Momentum fluxes
 | Variable | Formula |
 |----------|--------|
 | τsx (x-component) | C10 ρ0 Wβ Wx |
 | τsy (y-component) | C10 ρ0 Wβ Wy |
 
-# Heat fluxes
+### Heat fluxes
 | Variable | Formula |
 |----------|--------|
 | Latent heat flux | L · 0.622 / Patm · CW · u(wind) · ρ(air) · esat · (Rh − 1) |
@@ -30,7 +30,7 @@ It accounts for environmental forcing such as:
 | Incoming longwave | ϵair · σ · Tair⁴ · (1 − Rlw) |
 | Emitted longwave | ϵwater · σ · Twater⁴ |
 
-# Parameters
+### Parameters
 
 | Parameter | Description |
 |----------|------------|
@@ -69,17 +69,6 @@ It accounts for environmental forcing such as:
 8. Run `aem3d.exe`
 9. Post-process output files
 
-
----
-
-## 🧪 Initialization
-
-Initial conditions can be defined as:
-
-- Uniform values
-- Vertical profiles
-- Horizontal fields
-- Custom user subroutines
 
 ---
 
