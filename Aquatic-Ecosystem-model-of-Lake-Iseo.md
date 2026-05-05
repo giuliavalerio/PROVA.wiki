@@ -1,6 +1,6 @@
-# AEM3D Documentation
+# Aquatic Ecosystem model of Lake Iseo
 
-AEM3D è un modello numerico 3D per ecosistemi acquatici.
+This page describes the components of the modeling framework that was developed for the realization of an ecological digital twin of Lake Iseo
 
 ## Contenuti
 - [Overview](Overview)
