@@ -1,5 +1,5 @@
 
-## ▶️ Running AEM3D
+## Running AEM3D
 
 Main configuration file:
 - `run_aem3d.dat`
@@ -11,7 +11,7 @@ Controls:
 
 ---
 
-## 🧩 Simulation Modules
+## Simulation Modules
 
 Modules can be enabled/disabled.
 
