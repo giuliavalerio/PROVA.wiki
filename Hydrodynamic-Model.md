@@ -20,14 +20,15 @@ It accounts for environmental forcing such as:
 
 ## Standard simulation workflow
 
-1. [Prepare bathymetry file](Prepare-bathymetry)
+1. [Prepare the bathymetry file](Prepare-bathymetry)
 2. [Define the boundary conditions](Define-BC)
-3. Run the pre-processor, which senerates `sparsedata.unf` and `usedata.unf`
+3. Run the pre-processor, which generates `sparsedata.unf` and `usedata.unf`
 4. Configure `run_aem3d.dat`
-5. Prepare boundary condition files
-6. Prepare initial condition files
-7. Run `aem3d.exe`
-8. Post-process output files
+5. [Prepare the boundary condition files](Define-BC-files)
+6. [Prepare the initial condition files](Define-INI-files)
+7. [Define the outputs](Define-OUT-files)
+8. Run `aem3d.exe`
+9. Post-process output files
 
 ---
 
