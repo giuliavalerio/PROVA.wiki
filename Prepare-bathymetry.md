@@ -1,10 +1,10 @@
 
-## `Bathymetry.md`
+## `Bathymetry`
 
 ```markdown
 # Bathymetry
 
-The `run_aem3d.dat` file defines the geometry and grid of the model domain which must be placed within the "pre" folder.
+The bathymetry file defines the geometry and grid of the model domain and must be placed within the "pre" folder.
 
 ## Key concepts
 
