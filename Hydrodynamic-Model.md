@@ -13,7 +13,7 @@ It accounts for environmental forcing such as:
 
 ---
 
-# Energy balance
+## Energy balance
 
 
 ---
