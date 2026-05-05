@@ -13,10 +13,15 @@ It accounts for environmental forcing such as:
 
 ---
 
+# Energy balance
+
+
+---
+
 ## Standard simulation workflow
 
-1. [Prepare bathymetry](Prepare-bathymetry)
-2. Prepare `bc.dat`
+1. [Prepare bathymetry file](Prepare-bathymetry)
+2. [Prepare boundary conditions files](Prepare-BC)
 3. Optionally prepare `levee.dat`
 4. Optionally prepare `update.dat`
 5. Run the pre-processor
