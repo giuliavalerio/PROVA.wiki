@@ -13,17 +13,19 @@ It accounts for environmental forcing such as:
 
 ---
 
-## ⚙️ Workflow
+## Standard simulation workflow
 
-Typical simulation workflow:
-
-1. Prepare geometry (`bathymetry.dat`)
-2. Define boundary conditions (`bc.dat`)
-3. Run pre-processor
-4. Configure simulation (`run_aem3d.dat`)
-5. Prepare temporal boundary condition files
-6. Run AEM3D
-7. Post-process results
+1. Prepare `bathymetry.dat`
+2. Prepare `bc.dat`
+3. Optionally prepare `levee.dat`
+4. Optionally prepare `update.dat`
+5. Run the pre-processor
+6. Generate `sparsedata.unf` and `usedata.unf`
+7. Configure `run_aem3d.dat`
+8. Prepare boundary condition files
+9. Prepare initial condition files
+10. Run `aem3d.exe`
+11. Post-process output files
 
 ---
 
